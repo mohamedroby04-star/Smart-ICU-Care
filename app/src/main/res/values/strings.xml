@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Smart Care</string>
+    <string name="app_subtitle">ICU Risk &amp; Care</string>
+    <string name="welcome_description">نظام ذكي لمتابعة مرضى الرعاية المركزة، التنبؤ المبكر بمخاطر قرح الفراش، ومراقبة مؤشرات مكافحة العدوى</string>
+    <string name="enter_dashboard">الدخول إلى لوحة المتابعة</string>
+    <string name="prototype_disclaimer">تنويه: هذا النظام نموذج أولي تعليمي/استرشادي ببيانات تجريبية ولا يغني عن التقييم الطبي المباشر.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Smart Care",
+  "description": "Smart Care (ICU Risk & Care) by Mohamed Roby — نظام ذكي لمتابعة مرضى الرعاية المركزة، التنبؤ المبكر بمخاطر قرح الفراش، ومراقبة مؤشرات مكافحة العدوى",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
